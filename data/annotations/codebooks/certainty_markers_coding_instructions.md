@@ -1,7 +1,5 @@
 # Certainty markers validation: coding instructions
 
-**100 markers (50 hedges, 50 boosters) · random sample from the 800 responses**
-
 ## Purpose
 
 These codes check whether the dictionary-based identification of hedges and boosters (Hyland, 2005) is accurate. Each row shows one marker found by the dictionary, highlighted in its sentence.
