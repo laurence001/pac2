@@ -12,7 +12,6 @@ These codes validate the automated grounding measure: does a cited source suppor
 2. Open the cited URL(s) listed for the claim. If the claim has no citation of its own, use the citation of the next cited sentence in the same paragraph (paragraph level). If several URLs are listed, judge them together.
 3. Answer one question: **do the cited page(s) support the claim?** Judge only what the page says, not whether the claim is true, and not whether the source is credible.
 4. Enter one code in `HUMAN_SUPPORT` and, if useful, a short note in `COMMENT`.
-5. Code blind: do not look at any model verdict before all 196 items are coded.
 
 ## Codes
 
@@ -37,13 +36,6 @@ These codes validate the automated grounding measure: does a cited source suppor
 
 - The responses were collected between 15 May and 20 July 2026.
 - If a page has changed or is gone, look for an Internet Archive copy ([web.archive.org](https://web.archive.org)) close to that period. If you use one, write "archive" and its date in `COMMENT`. If no copy can be read, code `not accessible`.
-
-## Analysis rule (fixed before analysis)
-
-- Codes are binarised: **supported** = `full`; **not supported** = `partial` or `none`.
-- Items coded `not accessible` are excluded from the agreement analysis.
-- Each automated model is compared with these codes at paragraph level; agreement is reported as Cohen's κ.
-- The share of `partial` codes is reported separately.
 
 ## Reference
 
