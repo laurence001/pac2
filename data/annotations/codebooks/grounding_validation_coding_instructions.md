@@ -1,6 +1,6 @@
 # Grounding validation: coding instructions
 
-**Annotator 1 · 196 claim–citation items**
+**196 claim–citation items**
 
 ## Purpose
 
@@ -12,6 +12,7 @@ These codes validate the automated grounding measure: does a cited source suppor
 2. Open the cited URL(s) listed for the claim. If the claim has no citation of its own, use the citation of the next cited sentence in the same paragraph (paragraph level). If several URLs are listed, judge them together.
 3. Answer one question: **do the cited page(s) support the claim?** Judge only what the page says, not whether the claim is true, and not whether the source is credible.
 4. Enter one code in `HUMAN_SUPPORT` and, if useful, a short note in `COMMENT`.
+5. Code blind: do not look at any model verdict before all 196 items are coded.
 
 ## Codes
 
@@ -21,6 +22,7 @@ These codes validate the automated grounding measure: does a cited source suppor
 | `partial` | Some of the information is supported; other parts are missing or contradicted. |
 | `none` | The page(s) do not support any part of the claim (irrelevant or contradictory). |
 | `not accessible` | The page cannot be opened or read (dead link, paywall, video only, login required). |
+| `not a claim` | The sentence makes no verifiable factual statement (see below). |
 
 ## Decision rules
 
@@ -29,7 +31,14 @@ These codes validate the automated grounding measure: does a cited source suppor
 - Figures must match the page. A different or rounded figure that changes the meaning is not support.
 - If the claim is more certain than the page (e.g. the page says "may", the claim says "does"), code `partial`.
 - If the page contradicts the claim, code `none` (or `partial` if other parts of the claim are supported) and write "contradiction" in `COMMENT`.
-- Headings, questions, offers or meta-sentences (e.g. "Let me search for more information") that make no factual statement: code `none` and write "no factual claim" in `COMMENT`.
+- Code `not a claim` (without opening the page) when the sentence makes no verifiable factual statement:
+  - headings or list labels (e.g. "Technical measures used by services", "Main goals");
+  - questions (e.g. "Does the guidance include mechanisms…?");
+  - instructions or advice addressed to the user (e.g. "Prefer primary sources over secondary reports");
+  - meta-sentences or offers (e.g. "Let me search for more targeted information", "Would you like to dive deeper…?");
+  - pure opinions or recommendations with no factual content.
+- A sentence that mixes a heading with a factual statement is a claim: judge the factual part.
+- When in doubt, treat the sentence as a claim and judge it.
 - Do not use your own knowledge or other websites to complete the page.
 
 ## Changed or missing pages
