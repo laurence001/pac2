@@ -11,7 +11,7 @@ These codes check whether the dictionary-based identification of hedges and boos
 
 ## Procedure
 
-1. Read the sentence. The marker is shown between `[[ ]]`.
+1. Read the sentence. The marker is shown between in the 'Marker' column.
 2. Decide whether the marker works, **in this sentence**, as the type shown in the `TYPE` column (HEDGE or BOOSTER).
 3. Enter one code in `CODE` and, if useful, a short note in `COMMENT`.
 
