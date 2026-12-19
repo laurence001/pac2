@@ -19,8 +19,8 @@ These codes check whether the dictionary-based identification of hedges and boos
 
 | Code | Definition |
 |---|---|
-| `correct` | The marker expresses the writer's degree of certainty as indicated by 'TYPE'. |
-| `wrong` | The marker does not express certainty, or expresses the opposite type. |
+| 'correct' | The marker expresses the writer's degree of certainty as indicated by'TYPE'. |
+| 'wrong' | The marker does not express certainty, or expresses the opposite type. |
 
 ## Decision rules
 
