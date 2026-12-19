@@ -32,7 +32,7 @@ These codes check whether the dictionary-based identification of hedges and boos
   - *proves* or *shows that* in a quoted question or a negation that cancels the certainty ("does not show that").
 - Reported certainty counts: "studies show that…" or "research demonstrates…" is a booster, since the response presents the finding as established.
 - Negated boosters that express doubt ("it is not clear whether…") are coded `wrong` for BOOSTER; "unclear" listed as HEDGE is `correct`.
-- When in doubt, code `correct` and explain in `COMMENT`.
+- When in doubt, code `correct` and explain separately.
 
 
 ## Reference
