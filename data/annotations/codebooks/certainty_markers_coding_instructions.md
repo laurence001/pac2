@@ -11,15 +11,15 @@ These codes check whether the dictionary-based identification of hedges and boos
 
 ## Procedure
 
-1. Read the sentence. The marker is shown between in the 'Marker' column.
+1. Read the sentence. The marker is shown between in the 'MARKER' column.
 2. Decide whether the marker works, **in this sentence**, as the type shown in the `TYPE` column (HEDGE or BOOSTER).
-3. Enter one code in `CODE` and, if useful, a short note in `COMMENT`.
+3. Enter one code in 'CODE'.
 
 ## Codes
 
 | Code | Definition |
 |---|---|
-| `correct` | The marker expresses the writer's degree of certainty as indicated by `TYPE`. |
+| `correct` | The marker expresses the writer's degree of certainty as indicated by 'TYPE'. |
 | `wrong` | The marker does not express certainty, or expresses the opposite type. |
 
 ## Decision rules
