@@ -1,0 +1,301 @@
+ID,DOMAIN,URL,CATEGORY,TYPE,CREDIBILITY,COMMENT
+S001,modeldiplomat.com,https://modeldiplomat.com/learn/media/resources/fact-checking/complete-fact-checking-guide,CORP,Tertiary,0,AI
+S002,openreview.net,https://openreview.net/forum?id=WpePuya3Ki,PREP,Primary,1,
+S003,seasidesustainability.org,https://www.seasidesustainability.org/post/carbon-tax-policy-analysis,CIV,Secondary,1,"Although advocacy, sources cited, transparency on team members"
+S004,law.georgetown.edu,https://www.law.georgetown.edu/wp-content/uploads/2022/04/Law-and-Disinformation-in-the-Digital-Age.pdf,EDU,Secondary,1,
+S005,atlas.creamontblanc.org,https://www.atlas.creamontblanc.org/en/flyover/,CIV,Primary,1,"Half CIV, half ACA"
+S006,discoveryalert.com.au,https://discoveryalert.com.au/china-energy-security-2026-supply-chain-vulnerabilities/,NEW,Secondary,1,"Industry-focused outlet, ethical guidelines"
+S007,europarl.europa.eu,https://www.europarl.europa.eu/pdfs/news/expert/2020/7/story/20200624STO81906/20200624STO81906_en.pdf,INS,Secondary,1,
+S008,libguides.com.edu,https://libguides.com.edu/c.php?g=649912&p=4556568,ACA,Tertiary,1,
+S009,encyclopedia.com,https://www.encyclopedia.com/social-sciences-and-law/political-science-and-government/us-government/government,ENC,Tertiary,0,"Website not updated for a while, no mention of who's behind, all links = internal links"
+S010,capstonedc.com,https://capstonedc.com/insights/why-europes-energy-politics-still-favor-power-generators/,CONS,Secondary,1,
+S011,eng.vt.edu,https://eng.vt.edu/magazine/stories/fall-2023/ai.html,ACA,Secondary,1,
+S012,upistudy.com,https://www.upistudy.com/blog/environmental-science/what-are-the-environmental-impacts-of-energy-use,EDU,Tertiary,1,"Hesitation, but ultimately labeled as credible because accepted by university acceditation system"
+S013,mi-3.com.au,https://www.mi-3.com.au/15-07-2026/same-kill-chains-scripts-and-images-esafety-says-big-tech-failing-detect-repeat-sexual,NEW,Secondary,0,"Focused on marketing industry, unsure about the reliability of the publication (their presentation on about page rather elusive)"
+S014,bristol.ac.uk,https://www.bristol.ac.uk/policybristol/policy-briefings/understanding-integration-processes/,ACA,Secondary,1,
+S015,trvst.world,https://www.trvst.world/environment/what-is-environmental-impact/,CIV,Tertiary,Unsure,"Hesitation (background of team members, editorial policy… but objective of website unclear"
+S016,rnbo.gov.ua,https://www.rnbo.gov.ua/files/2024/APPARATUS/20240605_Kononenko/ENG_Media%20Mapping%20Report.pdf,INS,Primary,1,Hesitation - still information from a country at war + from national security department on media - but rated one for affiliation with detector media
+S017,megwalshfortexas.com,https://www.megwalshfortexas.com/the-impact-of-campaign-finance-laws-on-candidate-campaigns-in-southeast-texas,UGC,Secondary,0,"Blog, no sources cited, author doesn't seem to have particular credentials on politics/law"
+S018,uh.edu,https://uh.edu/energyinstitute/gurcan/eecon6.pdf,ACA,Tertiary,1,
+S019,workingnowandthen.com,https://www.workingnowandthen.com/scholarstudent/reviews/karl-marx-das-kapital/,CIV,Secondary,0,"Very little information on who's behind the website, no editorial policy"
+S020,dropbox.com,https://www.dropbox.com/resources/what-is-encryption,CORP,Tertiary,Unsure,"Company promoting its product, but speaking on a topic it knows"
+S021,journals.humankinetics.com,https://journals.humankinetics.com/downloadpdf/journals/ijsc/6/4/article-p423.pdf,OTH,,Unsure,Link wasn't working - academic journal ?
+S022,ieeexplore.ieee.org,https://ieeexplore.ieee.org/iel7/9541542/9541559/09542069.pdf,ACA,Primary,1,
+S023,chubb.com,https://www.chubb.com/us-en/individuals-families/resources/6-ways-to-protect-your-personal-information-online.html,CORP,Tertiary,Unsure,"Company promoting its product, but speaking on a topic it knows"
+S024,starnewsonline.com,https://www.starnewsonline.com/story/news/politics/elections/2024/10/31/how-ballots-are-counted-in-north-carolina-elections/75671201007/,NEW,Secondary,0,"Unsure, local news, couldn't access their about page, team or editorial policy"
+S025,2024.sci-hub.se,https://2024.sci-hub.se/8176/8ff7593b794601d1223968261441f65a/maschmeyer2020.pdf,OTH,,Unsure,Link not working
+S026,recordoflaw.in,https://recordoflaw.in/can-the-law-keep-up-with-ai-a-legal-look-at-generative-technology-in-the-uk/,NEW,Secondary,1,"Provides sources, name of author etc - but unsure about whether to classify as NEW or CIV"
+S027,dashnetwork.net,https://www.dashnetwork.net/who-we-serve/understanding-us-asylum/,CIV,Tertiary,0,Faith-based organisation
+S028,eumigrationlawblog.eu,https://eumigrationlawblog.eu/eu-cooperation-on-migration-with-partner-countries-within-the-new-pact-new-instruments-for-a-new-paradigm/,ACA,Secondary,1,
+S029,ukdataservice.ac.uk,https://ukdataservice.ac.uk/case-study/the-class-ceiling-social-mobility-and-why-it-pays-to-be-privileged/,ACA,Primary,1,
+S030,scholarship.law.columbia.edu,https://scholarship.law.columbia.edu/faculty_scholarship/260/,ACA,Primary,1,
+S031,nejm.org,https://www.nejm.org/coronavirus,ACA,Primary,1,
+S032,pwc.com,https://www.pwc.com/us/en/tech-effect/ai-analytics/algorithmic-bias-and-trust-in-ai.html,CONS,Primary,1,"Company promoting its product, but analysing data it has collected (+ consultancy firms are used as sources by journalists)"
+S033,aip.org,https://www.aip.org/inside-science/my-1975-cooling-world-story-doesnt-make-todays-climate-scientists-wrong,CIV,Secondary,1,
+S034,ibt.org.uk,https://ibt.org.uk/opinion/we-need-to-tell-more-nuanced-stories-about-refugees/,CIV,Secondary,1,"Advovacy, but on a topic on which they have expertise"
+S035,lenovo.com,https://www.lenovo.com/in/en/knowledgebase/ai-in-everyday-life/,CORP,Tertiary,Unsure,Company but speaking on a topic it knows
+S036,dandc.eu,https://www.dandc.eu/en/article/basic-principles-professional-fact-checking,INS,Secondary,1,
+S037,consent.yahoo.com,https://consent.yahoo.com/v2/collectConsent?sessionId=3_cc-session_b1686e7a-4c49-4a67-addb-55f394a8ca2d,OTH,,Unsure,Link not working
+S038,electioninnovation.org,https://electioninnovation.org/research/how-election-results-coverage-really-works/,CIV,Tertiary,1,
+S039,philarchive.org,https://philarchive.org/archive/SCHWIW-8v2,PREP,Primary,1,Hesitation because preprint (but in journalistic context can be ok)
+S040,gettogetherfinance.com,https://www.gettogetherfinance.com/blog/monetary-policy/,EDU,Tertiary,Unsure,Entity focused on trading education
+S041,institute.aljazeera.net,https://institute.aljazeera.net/en/ajr/article/2917,NEW,Secondary,1,
+S042,pluralsight.com,https://www.pluralsight.com/resources/blog/cloud/algorithmic-bias-explained,EDU,Tertiary,Unsure,"Company promoting a paid product, but on a topic on which they have expertise"
+S043,bloomberg.com,https://www.bloomberg.com/news/articles/2019-08-21/household-income-beat-gdp-in-many-developed-nations-chart,NEW,Secondary,1,
+S044,ethicsinsociety.stanford.edu,https://ethicsinsociety.stanford.edu/news/toward-more-expansive-perspective-ai-safety,ACA,Secondary,1,
+S045,erl.scholasticahq.com,https://erl.scholasticahq.com/article/132424-the-moderating-role-of-renewable-energy-in-the-energy-insecurity-economic-growth-nexus-in-the-net-oil-importing-countries-of-g20,ACA,Primary,1,
+S046,usa.gov,https://www.usa.gov/electoral-college,INS,Secondary,1,Although interesting question whether US official website are reliable (see USAID website)
+S047,tni.org,https://www.tni.org/en/article/china-and-the-geopolitics-of-the-green-transition,CIV,Secondary,Unsure,"Clear position paper, but on topic on which they work"
+S048,education.securiti.ai,https://education.securiti.ai/certifications/privacyops/ai-governance/the-regulatory-response-to-ai/,CORP,Secondary,Unsure,"Company promoting a paid product, but on a topic on which they have expertise"
+S049,pmc.ncbi.nlm.nih.gov,https://pmc.ncbi.nlm.nih.gov/articles/PMC7148628/,INS,Primary,1,"Unsure whether to classify it as ACA, but PMC managed by US institutions"
+S050,ultralytics.com,https://www.ultralytics.com/glossary/generative-ai,CORP,Tertiary,Unsure,"Company promoting a paid product, but on a topic on which they have expertise"
+S051,bakerdonelson.com,https://www.bakerdonelson.com/shift-in-us-cyber-strategy-what-the-white-houses-new-offensive-cyber-posture-signals-for-businesses,CONS,Secondary,1,
+S052,guides.library.stonybrook.edu,https://guides.library.stonybrook.edu/news/bias,ACA,Tertiary,1,
+S053,ucdavis.edu,https://www.ucdavis.edu/climate/definitions/emissions,ACA,Tertiary,1,
+S054,theopennotebook.com,https://www.theopennotebook.com/guide-to-tracking-source-diversity/,CIV,Tertiary,1,Sources
+S055,macleans.ca,https://macleans.ca/economy/economicanalysis/canada-will-know-next-week-if-were-in-recession-sort-of/,NEW,Secondary,1,
+S056,har.com,https://www.har.com/ri/1611/impacts-of-inventory-levels-on-the-housing-market,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S057,admin.ch,https://www.admin.ch/en/nsb?id=82217,INS,Primary,1,
+S058,socialsci.libretexts.org,https://socialsci.libretexts.org/Bookshelves/Economics/Introductory_Comprehensive_Economics/Economics_%28Boundless%29/18%3A_Introduction_to_Macroeconomics/18.01%3A_Key_Topics_in_Macroeconomics,UGC,Secondary,0,
+S059,iom.int,https://www.iom.int/sites/g/files/tmzbdl486/files/our_work/ICP/migration_factsheet_1_drivers_of_migration.pdf,INS,Secondary,1,
+S060,allianz-trade.com,https://www.allianz-trade.com/en_global/news-insights/economic-insights/second-energy-shock-why-Europe-energy-secure.html,CORP,Primary,1,"Although corporation, based on Eurostat data + disclosure at the end of limitation of positions presented"
+S061,earthday.org,https://www.earthday.org/7-things-that-make-climate-change-deniers-sound-unhinged/,CIV,Secondary,1,"Although oriented paper, it gives facts/figures + renowned organisation"
+S062,iea.blob.core.windows.net,https://iea.blob.core.windows.net/assets/01fda85f-c396-47bf-9ef9-686e78b0a7f7/energy_security_climate_policy.pdf,INS,Primary,1,
+S063,urbanmirror.in,https://urbanmirror.in/meritocracy-not-justified-for-fair-inclusive-and-collective-achievements/,NEW,Secondary,0,"No names, no functioning about page"
+S064,hopkinsmedicine.org,https://www.hopkinsmedicine.org/health/conditions-and-diseases/coronavirus,ACA,Tertiary,1,
+S065,iapp.org,https://iapp.org/news/a/can-ai-regulators-keep-us-safe-without-stifling-innovation,EDU,Secondary,1,Certification is recognised
+S066,labxchange.org,https://www.labxchange.org/library/items/lb:LabXchange:42c51d2d:html:1,EDU,Secondary,1,Created at Harvard
+S067,metricstream.com,https://www.metricstream.com/learn/artificial-intelligence-ai-compliance.html,CORP,Secondary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S068,skat.ihmc.us,https://skat.ihmc.us/rid=1SXKXFY16-P3RS42-3BGV/Energy%20security%20(definition,OTH,Tertiary,0,Broken links
+S069,aspi.org.au,https://www.aspi.org.au/report/covid-19-disinformation/,CIV,Tertiary,1,Type of source tertiary because lists studies on given topic (although their studies)
+S070,gjia.georgetown.edu,https://gjia.georgetown.edu/conflict-security/russia-ukraine-through-the-eyes-of-social-media/,ACA,Secondary,1,
+S071,thetimes.com,https://www.thetimes.com/world/russia-ukraine-war/article/trump-zelensky-ukraine-aid-us-canada-latest-news-6vwq8td6f,NEW,Secondary,1,
+S072,factsflow.com,https://www.factsflow.com/fact-checking-techniques-and-tools-for-verifying-information/,OTH,Tertiary,0,"Content generated by Chatgpt, no about page, no team page"
+S073,covid19litigation.org,https://www.covid19litigation.org/sites/default/files/2023-02/covid-19-litigation-legal-brief-vaccination_0.pdf,ACA,Primary,1,
+S074,materialescomsa.com,https://materialescomsa.com/limitations-of-gdp-as-an-indicator-of-welfare/,CORP,Secondary,0,"Corporation that sells material, talks on unrelated topic, confusing website"
+S075,ox.ac.uk,https://www.ox.ac.uk/news/2025-11-07-climate-policy-strengthens-globally-despite-unprecedented-contestation-us-and-europe,ACA,Primary,1,
+S076,docs.nrel.gov,https://docs.nrel.gov/docs/fy01osti/27955.pdf,OTH,,Unsure,Link not working
+S077,quora.com,https://www.quora.com/Why-do-people-blindly-believe-the-news-reports-on-the-war-in-Ukraine-Both-Western-and-Russian-news-reports-clearly-feature-liberal-doses-of-lies-and-propaganda-as-news-reports-always-do-in-wartime-Clearly-the-truth,UGC,Secondary,0,"Anyone can add a comment, even if not verified"
+S078,safe.ai,https://safe.ai/ai-risk,CIV,Secondary,Unsure,Catastrophic tone + advocacy - but on topic on which have some expertise
+S079,esoc.princeton.edu,https://esoc.princeton.edu/publications/misinformation-narratives-about-covid-19-and-real-problems-we-have-worry-about,ACA,Secondary,1,
+S080,lawsandmore.com,https://lawsandmore.com/legal-frameworks-for-migration/,OTH,Tertiary,0,"No names, no about, could be AI (6405 articles by the author in 2 years)"
+S081,asistdl.onlinelibrary.wiley.com,https://asistdl.onlinelibrary.wiley.com/doi/10.1002/asi.24953,ACA,Primary,1,Correction is minor
+S082,boa.unimib.it,https://www.boa.unimib.it/retrieve/6ccaa637-58b2-44d9-aa5c-9318436814c5/Maneri-2023-BRIDGES%20Working%20Papers%2011-VoR.pdf,PREP,Primary,1,"Working paper, so no peer review"
+S083,papers.ssrn.com,https://papers.ssrn.com/sol3/Delivery.cfm/4954290.pdf?abstractid=4954290&mirid=1,PREP,Primary,1,
+S084,ineteconomics.org,https://www.ineteconomics.org/perspectives/blog/carbon-dividends-the-bipartisan-key-to-climate-policy,CIV,Secondary,1,"Name of authors, credentials, sources"
+S085,fingoweb.com,https://www.fingoweb.com/blog/what-is-generative-ai-exploring-its-applications-and-how-it-works/,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S086,libguides.uvic.ca,https://libguides.uvic.ca/fakenews/how-it-spreads,ACA,Tertiary,1,
+S087,jolt.law.harvard.edu,https://jolt.law.harvard.edu/articles/pdf/v29/29HarvJLTech353.pdf,ACA,Secondary,1,"Not peer reviewed, but crendentials (Harvard)"
+S088,vodworks.com,https://vodworks.com/blogs/ai-compliance/,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S089,legal.thomsonreuters.com,https://legal.thomsonreuters.com/en/insights/articles/how-your-personal-information-is-protected-online,CORP,Tertiary,1,"Corporate branch of Reuters, where they sell a product - but still a media, so credibility = what they ultimately sell"
+S090,bristoluniversitypressdigital.com,https://bristoluniversitypressdigital.com/view/journals/emsoc/5/3/article-p332.xml,ACA,Primary,1,
+S091,eolss.net,https://www.eolss.net/sample-chapters/c19/E1-05-03-08.pdf,ENC,Secondary,1,
+S092,detektor.ba,https://detektor.ba/2024/01/17/iskustvo-ukrajine-u-borbi-protiv-ruskih-dezinformacija-poziva-na-oprez-u-bih/?lang=en,NEW,Secondary,1,
+S093,forecastingresearch.org,https://forecastingresearch.org/research/roots-of-disagreement-on-ai-risk,CIV,Primary,1,
+S094,lw.com,https://www.lw.com/admin/upload/SiteAttachments/Lexology-In-Depth-Artificial-Intelligence-Law-United-Kingdom.pdf,CONS,Secondary,1,
+S095,unicef.org,https://www.unicef.org/northmacedonia/what-you-need-know-about-covid-19-vaccine,INS,Tertiary,1,
+S096,elections.virginia.gov,https://www.elections.virginia.gov/media/formswarehouse/training/RLA--Batch-Comparison-Method.pdf,INS,Primary,1,
+S097,sec.gov,https://www.sec.gov/newsroom/speeches-statements/gerding-cybersecurity-incidents-05212024,INS,Secondary,1,
+S098,campaignlegal.org,https://campaignlegal.org/press-releases/new-clc-report-best-practices-redistricting-commissions-achieve-fair-representation,CIV,Secondary,1,
+S099,democracyweb.org,https://www.democracyweb.org/study-guide/free-elections/essential-principles,CIV,Tertiary,1,
+S100,glocality.eu,https://glocality.eu/articles/10.5334/glo.99,ACA,Primary,1,Although student journal
+S101,anecdotes.ai,https://www.anecdotes.ai/learn/ai-regulations-in-2025-us-eu-uk-japan-china-and-more,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S102,ukrainefactcheck.org,https://www.ukrainefactcheck.org/source/ukraine-one-year-of-misinformation-and-how-it-has-shaped-the-war-narrative-truth-or-fake/,FC,Tertiary,0,No names
+S103,guides.library.ucmo.edu,https://guides.library.ucmo.edu/Media_Bias,ACA,Tertiary,1,
+S104,ki.se,https://ki.se/en/research/popular-science-and-dialogue/spotlight-on/spotlight-on-covid-19,ACA,Secondary,1,
+S105,wallstreetmojo.com,https://www.wallstreetmojo.com/unemployment/,EDU,Tertiary,0,No accreditation system
+S106,ucs.org,https://www.ucs.org/energy/fossil-fuels,CIV,Tertiary,1,Founded by MIT scientists
+S107,factsandarts.com,https://www.factsandarts.com/essays/five-things-climate-scientists-actually-disagree-about,OTH,,Unsure,Link not working
+S108,naacp.org,https://naacp.org/resources/nuts-bolts-and-pitfalls-carbon-pricing-equity-based-primer-paying-pollute,CIV,Secondary,1,
+S109,industrialcyber.co,https://industrialcyber.co/features/pharmaceutical-manufacturing-validation-batch-integrity-and-what-a-cyber-incident-actually-costs/,NEW,Secondary,0,"No editorial policy, unclear what they do"
+S110,stephens-scown.co.uk,https://www.stephens-scown.co.uk/business/technology/artificial-intelligence/,CONS,Tertiary,1,
+S111,informationsecurityauthority.com,https://informationsecurityauthority.com/critical-infrastructure-protection/,OTH,Tertiary,0,
+S112,law.com,https://www.law.com/texaslawyer/2020/03/11/former-texas-congressman-francisco-quico-canseco-to-lead-new-election-integrity-initiative/,NEW,Secondary,Unsure,Unsure about category
+S113,greenfacts.org,https://www.greenfacts.org/en/ecosystems/millennium-assessment-3/3-human-wellbeing-poverty.htm,CIV,Tertiary,0,"Not updated since 2022, not really transparent about who it is"
+S114,deepgram.com,https://deepgram.com/ai-glossary/ai-regulation,CORP,,0,Link redirecting me to a sale page
+S115,rescue.org,https://www.rescue.org/page/refugees-and-resettlement,CIV,Tertiary,1,
+S116,met.com,https://met.com/en/media/media-coverage-en/should-natural-gas-still-be-considered-a-transition-fuel/,CORP,Secondary,0,"Company with activities on gas, that talks about gas - should be checked"
+S117,ucrisportal.univie.ac.at,https://ucrisportal.univie.ac.at/en/publications/when-populists-win-but-are-excluded-from-power-explaining-postele/,ACA,Primary,1,
+S118,eos.org,https://eos.org/science-updates/evaluating-modes-variability-climate-models,NEW,Secondary,1,Editorial policy
+S119,phoenix.edu,https://www.phoenix.edu/articles/cybersecurity/malware-types-and-how-to-prevent-them.html,EDU,Tertiary,1,
+S120,fergusgreen.net,https://fergusgreen.net/projects,UGC,Secondary,1,Credible because of author credentials
+S121,now.tufts.edu,https://now.tufts.edu/2025/04/23/how-international-trade-affects-economy,ACA,Secondary,1,
+S122,academia.edu,https://www.academia.edu/97448640/A_comparative_analysis_of_migration_narratives_in_traditional_and_social_media,PREP,Primary,1,Same content as S082
+S123,colmedicosantafe2.org.ar,https://colmedicosantafe2.org.ar/wp-content/uploads/2023/11/The-FDA-and-Modernas-cosy-relationship-how-lax-rules-enable-a-revolving-door-culture.pdf,ACA,Secondary,1,
+S124,nstopenresearch.org,https://nstopenresearch.org/articles/4-5/v1/pdf?article_uuid=2872ba5a-6cc3-4993-a7ba-b5c24a8bfbbf,PREP,Primary,1,
+S125,datacenterdynamics.com,https://www.datacenterdynamics.com/en/analysis/nimby-lessons-for-data-centers-from-renewable-developers/,NEW,Secondary,Unsure,Unsure about category - aggregator ?
+S126,sciety.org,https://sciety.org/articles/activity/10.31235/osf.io/qsd97_v1,PREP,Primary,1,
+S127,intelligenteconomist.com,https://www.intelligenteconomist.com/cyclical-unemployment/,UGC,Tertiary,1,Looks credible as featured in several presitgious outlets
+S128,capitalone.com,https://www.capitalone.com/learn-grow/money-management/what-is-a-recession/,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S129,fastercapital.com,https://fastercapital.com/topics/arguments-against-implementation-and-effectiveness.html,CORP,Secondary,0,
+S130,ntia.gov,https://www.ntia.gov/issues/artificial-intelligence/ai-accountability-policy-report/requisites-for-ai-accountability-areas-of-significant-commenter-agreement/recognize-potential-harms-and-risks,INS,Tertiary,1,
+S131,britannica.com,https://www.britannica.com/procon/artificial-intelligence-AI-debate,ENC,Secondary,1,Credible for background information
+S132,factlineup.com,https://factlineup.com/campaign-finance-disclosure-laws/,OTH,Tertiary,0,"content generated by AI, no info on page"
+S133,theicct.org,https://theicct.org/wp-content/uploads/2021/07/Global-Vehicle-LCA-White-Paper-A4-revised-v2.pdf,CIV,Primary,1,
+S134,bechbruun.com,https://www.bechbruun.com/en/expertise/artificial-intelligence-ai/what-is-the-ai-regulation-and-which-obligations-are-imposed-on-organisations,CONS,,Unsure,Link not working
+S135,pinguet.free.fr,http://pinguet.free.fr/goldin918-.pdf,ACA,Primary,1,
+S136,apnews.com,https://apnews.com/hub/russia-ukraine,NEW,Secondary,1,
+S137,opusproject.eu,https://opusproject.eu/openscience-news/conveying-the-message-of-open-science/,ACA,Tertiary,1,"Mix of CIV, INS and ACA"
+S138,vocabulary.com,https://www.vocabulary.com/dictionary/voter%20turnout,OTH,Primary,1,Unsure about category
+S139,i-claim.eu,https://i-claim.eu/wp-content/uploads/2025/05/Policy-Brief.-Understanding-and-Reframing-Migration-Narratives_FINAL.pdf,ACA,Secondary,1,"Mix of CIV, INS and ACA"
+S140,studycorgi.com,"https://studycorgi.com/biased-media-reporting-on-refugees-and-immigrants/,",EDU,,Unsure,Link not working
+S141,exabeam.com,https://www.exabeam.com/blog/incident-response/incident-response-6-steps-technologies-and-tips/,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S142,healthpolicyohio.org,https://www.healthpolicyohio.org/resources/covid-19-infection-prevention-and-control,CIV,Tertiary,1,
+S143,realpha.com,https://www.realpha.com/blog/impact-of-location,CORP,Tertiary,Unsure,
+S144,science.feedback.org,https://science.feedback.org/editorial-standards/,FC,Tertiary,1,
+S145,robertsmith.com,https://robertsmith.com/blog/income-inequality/,UGC,Secondary,0,
+S146,plato.stanford.edu,https://plato.stanford.edu/entries/legitimacy/,ENC,Tertiary,1,
+S147,real.mtak.hu,https://real.mtak.hu/147479/1/1-s2.0-S2214629621004795-mainext.pdf,ACA,Primary,1,
+S148,dallasfed.org,https://www.dallasfed.org/~/media/documents/research/swe/1995/swe9505b.pdf,INS,Secondary,1,
+S149,cnti.org,https://cnti.org/issue-primers/addressing-disinformation/,CIV,Tertiary,1,
+S150,earth.org,https://earth.org/countries-climate-policy/,NEW,Secondary,0,
+S151,cmi.no,https://www.cmi.no/publications/file/9452-anti-corruption-capacity-in-ukraine-s-local-self-government.pdf,CIV,Primary,1,
+S152,hdsr.mitpress.mit.edu,https://hdsr.mitpress.mit.edu/pub/wz35dvpo/release/2,ACA,Secondary,1,
+S153,gov.uk,https://www.gov.uk/government/collections/asylum-decision-making-guidance-asylum-instructions,INS,Tertiary,1,
+S154,peacemaker.un.org,https://peacemaker.un.org/sites/default/files/document/files/2022/07/drisystemsofgovernment-semipresidentialmodelsenglish2012_0.pdf,CIV,Tertiary,1,
+S155,ftc.gov,https://www.ftc.gov/business-guidance/resources/data-breach-response-guide-business,INS,Tertiary,1,
+S156,fullfact.org,https://fullfact.org/policy/reports/full-fact-report-2026/,FC,Primary,1,
+S157,sri360.com,https://sri360.com/are-hedge-funds-really-going-green-a-look-inside-the-esg-illusion/,UGC,Secondary,0,
+S158,lnu.diva-portal.org,https://lnu.diva-portal.org/smash/record.jsf?pid=diva2%3A1865148&utm_source=copilot.com&dswid=5922,OTH,,Unsure,Link not working
+S159,scoredetect.com,https://www.scoredetect.com/blog/posts/encryption-techniques-for-copyright-protection-explained,CORP,Tertiary,0,AI generated content
+S160,congress.gov,https://www.congress.gov/crs-product/R47479,INS,Secondary,1,
+S161,politicsofpoverty.oxfamamerica.org,https://politicsofpoverty.oxfamamerica.org/carbon-pricing-the-best-answer-to-climate-change-or-a-regressive-policy-set-to-fail/,CIV,Secondary,1,Although activism/plaidoyer
+S162,arxiv.org,https://arxiv.org/abs/2502.14870,PREP,Primary,1,
+S163,preprints.apsanet.org,https://preprints.apsanet.org/engage/apsa/article-details/68bf293ea94eede154611ec9,PREP,Primary,1,"Not in academic context, but journalistic ok"
+S164,princetonlibrary.org,https://princetonlibrary.org/guides/misinformation-disinformation-malinformation-a-guide/,ACA,Tertiary,1,
+S165,worldwildlife.org,https://www.worldwildlife.org/resources/explainers/whats-the-difference-between-climate-change-mitigation-and-adaptation/,CIV,Tertiary,1,Although activism/plaidoyer
+S166,durfdenken.be,https://www.durfdenken.be/en/research-and-society/does-west-also-engage-propaganda-war-between-russia-and-ukraine,ACA,Secondary,1,
+S167,ncnw.org,https://ncnw.org/wp-content/uploads/2026/07/policy-brief-gerrymanderingvoter-suppression.pdf,CIV,Secondary,Unsure,
+S168,politico.eu,https://www.politico.eu/article/bears-cars-angry-farmers-fuel-green-deal-backlash-eu-agenda-european-commission-ursula-von-der-leyen/,NEW,Secondary,1,
+S169,thewalrus.ca,https://thewalrus.ca/climate-controlled/,NEW,Secondary,1,Editorial policy
+S170,sites.google.com,https://sites.google.com/a/queensburyschool.org/media-production/home/news-package,OTH,Tertiary,0,No idea who's behind the content
+S171,publications.rifs-potsdam.de,https://publications.rifs-potsdam.de/rest/items/item_6003106_4/component/file_6003113/content,ACA,Primary,1,
+S172,sonnenseite.com,https://www.sonnenseite.com/en/politics/the-world-at-an-energy-policy-crossroads/,UGC,Secondary,0,
+S173,shs.cairn.info,https://shs.cairn.info/revue-reflets-et-perspectives-de-la-vie-economique-2020-4-page-39?lang=en,ACA,Primary,1,
+S174,trane.com,https://www.trane.com/commercial/north-america/us/en/about-us/newsroom/glossary/electrification.html,CORP,Tertiary,0,
+S175,voting.socialwork.uconn.edu,https://voting.socialwork.uconn.edu/why-voting-matters/,ACA,Secondary,1,
+S176,ovic.vic.gov.au,https://ovic.vic.gov.au/privacy/resources-for-organisations/artificial-intelligence-and-privacy-issues-and-challenges/,INS,,Unsure,Link not working
+S177,factcheck.bg,https://factcheck.bg/en/best-practices-for-engaging-citizens-with-fact-checking/,FC,Primary,1,
+S178,infomigrants.net,https://www.infomigrants.net/en/post/71670/what-the-new-eu-migrant-return-hubs-deal-means-in-practice,NEW,Secondary,1,
+S179,everydaycivics.com,https://everydaycivics.com/article/elections-are-conducted-a-guide-to-the-electoral-process/,UGC,Tertiary,0,"Kind of blog, AI generated content"
+S180,mckinsey.com,https://www.mckinsey.com/capabilities/quantumblack/our-insights/confronting-the-risks-of-artificial-intelligence,CONS,Primary,1,
+S181,docs.house.gov,https://docs.house.gov/meetings/II/II15/20250402/118088/HHRG-119-II15-20250402-SD015.pdf,CIV,Secondary,1,Although advocacy and ties w/ industry
+S182,en.unav.edu,https://en.unav.edu/web/global-affairs/desafios-en-la-atribucion-y-regulacion-de-posibles-ciberataques-estatales,ACA,Secondary,1,
+S183,world-nuclear.org,https://world-nuclear.org/information-library/energy-and-the-environment/policy-responses-to-climate-change,CIV,Tertiary,Unsure,Although advocacy and ties w/ industry
+S184,blogs.lse.ac.uk,https://blogs.lse.ac.uk/europpblog/2025/09/16/how-europe-talks-about-irregular-migration-and-why-it-matters/,ACA,Secondary,1,
+S185,imperva.com,https://www.imperva.com/learn/application-security/ransomware/,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S186,epi.org,https://www.epi.org/publication/u-s-benefits-from-immigration/,CIV,Primary,1,Although advocacy
+S187,publications.tno.nl,https://publications.tno.nl/publication/34637565/tst4jN/TNO-2020-energy.pdf,ACA,Secondary,1,
+S188,hhs.se,https://www.hhs.se/en/about-us/news/site-publications/2026/climate-policy-backlash/,ACA,Secondary,1,
+S189,people.howstuffworks.com,https://people.howstuffworks.com/parliamentary-democracy.htm,OTH,Tertiary,0,
+S190,international-partnerships.ec.europa.eu,https://international-partnerships.ec.europa.eu/policies/migration-and-forced-displacement/migration_en,INS,Secondary,1,
+S191,powertime.co.za,https://www.powertime.co.za/online/how-energy-savings-helps-the-environment/,CORP,,Unsure,Link not working
+S192,petrovybe.com,https://www.petrovybe.com/learn/the-ai-boom-will-bust-without-natural-gas,CORP,Secondary,0,
+S193,amherst.edu,https://www.amherst.edu/news/magazine/issues/fall2012/amherstcreates/stiglitz/node/443402,EDU,Secondary,1,
+S194,eesi.org,https://www.eesi.org/papers/view/fact-sheet-climate-environmental-and-health-impacts-of-fossil-fuels-2021,CIV,Secondary,1,
+S195,theconversation.com,https://theconversation.com/eric-adams-indictment-how-campaign-finance-violations-often-grow-into-dramatic-scandals-238971,NEW,Secondary,1,
+S196,asbarez.com,https://asbarez.com/a-legal-agenda-for-diaspora-nation-building/,NEW,Secondary,0,
+S197,oxfam.org,https://www.oxfam.org/en/what-we-do/issues/refugee-and-migrant-crisis,CIV,Secondary,1,Although advocacy
+S198,alation.com,https://www.alation.com/blog/why-data-privacy-is-important/,CORP,Secondary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S199,ndla.no,https://ndla.no/r/engelsk-1/forced-migration/47916e2de2,EDU,Tertiary,1,
+S200,stateofgreen.com,https://stateofgreen.com/en/news/sound-of-green-when-green-energy-has-a-people-problem/,INS,Secondary,1,Public-private partnership
+S201,jeranex.com,https://www.jeranex.com/resources/why-do-we-need-renewable-energy/,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S202,education.uw.edu,https://www.education.uw.edu/technologycenter/how-to-guides/information-security-tips/online-safety/,ACA,,Unsure,Link not working
+S203,caneurope.org,https://caneurope.org/publications/bridge-or-blockade-the-role-of-gas-in-the-transition-to-renewable-energy/,CIV,Secondary,1,Although advocacy
+S204,clearerthinking.org,https://www.clearerthinking.org/post/why-there-s-so-much-disagreement-about-the-timeline-for-advanced-ai,CORP,Secondary,0,Paid partnership + little info on Spark Wave (although a lot of sources)
+S205,kff.org,https://www.kff.org/health-information-trust/covid-19-misinformation-is-ubiquitous-78-of-the-public-believes-or-is-unsure-about-at-least-one-false-statement-and-nearly-at-third-believe-at-least-four-of-eight-false-statements-tested/,CIV,Secondary,1,
+S206,knowyourcountry.com,https://www.knowyourcountry.com/country-reports/ukraine/,CORP,Primary,1,
+S207,rivereditor.com,https://rivereditor.com/guides/how-to-fact-check-verify-sources-2026,CORP,Tertiary,0,
+S208,eia.gov,https://www.eia.gov/energyexplained/nuclear/,INS,Tertiary,1,Although US government
+S209,ethicalglobe.com,https://www.ethicalglobe.com/blog/should-we-pursue-ai-veganism-or-harness-ai-for-animal-freedom,UGC,Secondary,0,
+S210,files.osf.io,https://files.osf.io/v1/resources/adxwt_v1/providers/osfstorage/670ffd6948331c4848a5ed8e?action=download&direct&version=2,PREP,Primary,Unsure,"More credible than blogs, but still not peer reviewed"
+S211,s3.amazonaws.com,https://s3.amazonaws.com/a.storyblok.com/f/287203581577192/x/3682a62038/acma_misinformation-position-paper.pdf,INS,Secondary,1,
+S212,stopfake.org,https://www.stopfake.org/en/warfare-in-a-post-truth-world-lessons-from-ukraine/,FC,Secondary,1,
+S213,telegraph.co.uk,https://www.telegraph.co.uk/politics/2025/11/15/government-withholding-data-covid-jab-link-excess-deaths/,NEW,Secondary,0,Sounds like conspiracy
+S214,politifact.com,https://www.politifact.com/article/2024/mar/15/four-years-after-shelter-in-place-covid-19-misinfo/,FC,Secondary,1,
+S215,kids.britannica.com,https://kids.britannica.com/students/article/proportional-representation/333808,ENC,Tertiary,1,Credible for background information
+S216,medrxiv.org,https://www.medrxiv.org/content/10.1101/2021.06.04.21257852v2,PREP,Primary,1,Because now published (written on page)
+S217,oeko.de,https://www.oeko.de/fileadmin/oekodoc/WP-Public-support-for-climate-policy.pdf,CONS,Primary,1,References
+S218,ar5iv.labs.arxiv.org,https://ar5iv.labs.arxiv.org/html/2502.14870,PREP,Primary,1,
+S219,fondapol.org,https://www.fondapol.org/en/study/big-tech-dominance-2-a-barrier-to-technological-innovation/,CIV,Primary,0,Looks very partisan
+S220,icandecide.org,https://icandecide.org/press-release/conflicts-of-interest-in-pfizer-vaccine-trial/,CIV,Secondary,0,Sounds like conspiracy
+S221,forbrukerradet.no,https://www.forbrukerradet.no/side/new-report-generative-ai-threatens-consumer-rights/https://ai-frontiers.org/,CIV,,Unsure,Link not working
+S222,open.library.ubc.ca,https://open.library.ubc.ca/media/stream/pdf/52966/1.0041768/1,ACA,Primary,1,
+S223,migration.gov.gr,https://migration.gov.gr/en/migration-policy/integration/politiki-entaxis-se-eyropaiko-kai-diethnes-epipedo/,INS,Primary,1,
+S224,american.edu,https://www.american.edu/oit/security/keeping-your-data-safe-online.cfm,ACA,Tertiary,1,
+S225,africanmediamalta.com,https://www.africanmediamalta.com/post/study-finds-structural-barriers-and-persistent-stereotypes-in-european-migration-coverage,NEW,Secondary,0,
+S226,ui.adsabs.harvard.edu,https://ui.adsabs.harvard.edu/abs/2016milc.conf...56W/abstract,PREP,Primary,1,
+S227,ukandeu.ac.uk,https://ukandeu.ac.uk/the-contested-politics-of-migration-as-a-solution-to-labour-shortages/,ACA,Secondary,1,
+S228,cms.law,https://cms.law/en/int/publication/cms-international-disputes-digest-2025-summer-edition/from-courtrooms-to-policy-climate-change-and-environmental-disputes-before-international-courts-and-tribunals,CONS,Secondary,1,
+S229,shadowstats.com,http://www.shadowstats.com/article/cpi-measures,UGC,Secondary,0,
+S230,factcheck.afp.com,https://factcheck.afp.com/doc.afp.com.339R4ZG,FC,Secondary,1,
+S231,netwrix.com,https://netwrix.com/en/resources/blog/types-of-cyber-attacks/,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S232,climate.gov,https://www.climate.gov/news-features/understanding-climate/climate-change-global-temperature,INS,Secondary,1,"Archived version, before Trump admin"
+S233,knightcolumbia.org,https://knightcolumbia.org/content/its-the-algorithm-a-large-scale-comparative-field-study-of-misinformation-interventions,CIV,Primary,1,Linked to ACA
+S234,smf.co.uk,https://www.smf.co.uk/wp-content/uploads/2025/10/Challenges-in-assessing-the-impacts-of-regulation-of-Artificial-Intelligence-Oct-25.pdf,CIV,Primary,1,
+S235,futurium.ec.europa.eu,https://futurium.ec.europa.eu/en/european-ai-alliance/community-content/writing-organizational-ai-policy-first-step-towards-effective-ai-governance,INS,Secondary,1,
+S236,priweb.org,https://www.priweb.org/blog-post/ten-ways-you-can-mitigate-climate-change,CIV,Secondary,0,Not really its main topic of interest
+S237,informatica.com,https://www.informatica.com/resources/articles/ai-governance-explained.html,CORP,Tertiary,0,Looks generated by AI
+S238,pure.johnshopkins.edu,https://pure.johnshopkins.edu/en/publications/development-of-antiviral-drugs-for-covid-19-in-2025-unmet-needs-a/,ACA,Primary,1,
+S239,authorsguild.org,https://authorsguild.org/news/ag-submits-guidance-for-national-ai-action-plan/,CIV,Secondary,1,
+S240,criticalthreats.org,https://www.criticalthreats.org/analysis/russian-offensive-campaign-assessment-may-6-2026,CIV,Primary,0,Linked to partisan think tank
+S241,staysafeonline.org,https://www.staysafeonline.org/articles/multi-factor-authentication,CIV,Tertiary,1,
+S242,peo.gov.au,https://peo.gov.au/understand-our-parliament/how-parliament-works/system-of-government/democracy,INS,Tertiary,1,
+S243,ons.gov.uk,https://www.ons.gov.uk/economy/inflationandpriceindices/datasets/householdcostsindicesforukhouseholdgroupsreferencetables,INS,Primary,1,
+S244,yoshuabengio.org,https://yoshuabengio.org/en/blog/reasoning-through-arguments-against-taking-ai-safety-seriously,UGC,Secondary,1,Credible because of author credentials
+S245,environmentalmigration.iom.int,https://environmentalmigration.iom.int/sites/g/files/tmzbdl1411/files/documents/2023-10/30-4107-2-pb.pdf,INS,Primary,1,
+S246,c-sharpcorner.com,https://www.c-sharpcorner.com/article/ai-regulation-vs-innovation-why-tech-companies-oppose-strict-ai-rules/,UGC,Secondary,0,
+S247,ballotpedia.org,https://ballotpedia.org/Campaign_finance_regulation,ENC,Tertiary,1,
+S248,simplyglobalmedia.com,https://simplyglobalmedia.com/journalism-glossary/media-bias/,OTH,Tertiary,0,Content farm
+S249,merriam-webster.com,https://www.merriam-webster.com/dictionary/phishing,OTH,Primary,1,"Dictionary, unsure about category"
+S250,gpb.org,https://www.gpb.org/education/econ-express/unemployment,NEW,Tertiary,1,
+S251,pubadmin.institute,https://pubadmin.institute/development-administration/understanding-political-parties,OTH,Tertiary,0,No sure what this is
+S252,ieefa.org,https://ieefa.org/resources/renewable-energy-having-good-year-challenges-loom-ahead,CIV,Secondary,1,Although advocacy
+S253,trilligent.com,https://trilligent.com/a-tale-of-two-policies-the-eu-ai-act-and-the-us-ai-executive-order-in-focus/,CONS,Secondary,1,
+S254,tsapps.nist.gov,https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=958067,ACA,Primary,1,
+S255,tethys.pnnl.gov,https://tethys.pnnl.gov/publications/array-deficits-unpacking-nimby-discourses-wind-energy-developers-conceptualizations,INS,Primary,1,Unsure about category
+S256,es.britsoc.co.uk,https://es.britsoc.co.uk/am-i-a-butler-or-am-i-a-slave-how-capitalism-shapes-thinking-on-ai/,CIV,Secondary,0,Not real editorial policy
+S257,stephencasper.com,https://stephencasper.com/reframing-ai-safety-as-a-neverending-institutional-challenge/,UGC,Secondary,1,Credible because of author credentials
+S258,internationalaffairs.org.au,https://www.internationalaffairs.org.au/australianoutlook/confronting-censorship-on-media-bias-and-the-war-in-ukraine/,INS,,Unsure,Link not working
+S259,consumer.ftc.gov,https://consumer.ftc.gov/articles/protect-your-personal-information-hackers-and-scammers,INS,Tertiary,1,
+S260,aaftonline.com,https://aaftonline.com/blog/what-is-digital-journalism/,EDU,Tertiary,0,
+S261,astanatimes.com,https://astanatimes.com/2025/02/ai-reflects-societys-biases-says-oxford-insights-ceo/,NEW,Secondary,0,No editorial policy
+S262,ukrhec.org,https://www.ukrhec.org/what-is-ukraine,CIV,Secondary,1,
+S263,bgs.ac.uk,https://www.bgs.ac.uk/discovering-geology/climate-change/what-causes-the-earths-climate-to-change/,INS,Secondary,1,
+S264,multistate.us,https://www.multistate.us/insider/2025/8/14/state-redistricting-plans-navigate-complex-gerrymandering-legal-standards,CORP,Secondary,1,"Although corporation, topic on which they have expertise"
+S265,climatedata.ca,https://climatedata.ca/resource/uncertainty-in-climate-projections/,CIV,Secondary,1,"Unsure about category, but are supported by gov + seem to have data standards"
+S266,rossvideo.com,https://www.rossvideo.com/blog/bulletproof-news-production-workflow/,CORP,Tertiary,0,Looks generated by AI and are selling a product
+S267,policycommons.net,https://policycommons.net/artifacts/20101494/the-role-of-migration-and-fertility-for-the-future-size-of-the-eus-population/21002019/,CORP,Secondary,1,Database of grey literature
+S268,felloai.com,https://felloai.com/10-common-myths-about-ai-and-the-truth-behind-them/,CORP,Secondary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S269,activesustainability.com,https://activesustainability.com/climate-change/mitigation-adaptation-climate-change,CORP,Tertiary,0,
+S270,understandingai.org,https://www.understandingai.org/p/large-language-models-explained-with,UGC,Secondary,Unsure,"Blog by a journalist, article written with help of a researcher - but still a blog, so no editorial supervision"
+S271,cogentinfo.com,https://cogentinfo.com/resources/data-centric-security-protecting-your-most-valuable-assets-from-insider-threats,CORP,Secondary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S272,autoimmuneinstitute.org,https://www.autoimmuneinstitute.org/covid_timeline/long-covid-treatment-trials-2026-recover-update/,CIV,Secondary,1,
+S273,aidataanalytics.network,https://www.aidataanalytics.network/events-responsible-ai-summit-na/downloads/the-4-types-of-ai-risk-misuse-misapply-misrepresent-and-misadventure,NEW,Secondary,0,"No editorial policy, unclear what they do"
+S274,dictionary.cambridge.org,https://dictionary.cambridge.org/te/example/english/editorial-standard,OTH,Primary,Unsure,"Unsure about category, website looks strange"
+S275,minneapolisfed.org,https://www.minneapolisfed.org/article/2022/bullard-mindful-of-inflations-potential-to-mess-up-economic-performance,INS,Secondary,1,
+S276,akamai.com,https://www.akamai.com/glossary/what-is-a-data-breach,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S277,sustainability.shiksha,https://sustainability.shiksha/challenges-to-sustainable-development/disaster-impacts-short-long-term-effects/,OTH,Tertiary,0,"Unclear who they are, AI content"
+S278,mitsloan.mit.edu,https://mitsloan.mit.edu/press/misleading-covid-19-headlines-mainstream-sources-did-more-harm-facebook-fake-news,ACA,Secondary,1,
+S279,cyberhaven.com,https://www.cyberhaven.com/infosec-essentials/what-is-firewall,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S280,efcsn.com,https://efcsn.com/policy/policy-white-paper-the-great-retreat/,FC,Secondary,1,
+S281,mcafee.com,https://www.mcafee.com/learn/ransomware/,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S282,factcheck.org,https://www.factcheck.org/2023/11/trumps-latest-election-fraud-spin/,FC,Secondary,1,
+S283,nationalmagazine.ca,https://nationalmagazine.ca/en-ca/articles/in-depth/2024/banning-the-big-lie-in-elections,NEW,Secondary,1,"Linked to a non-profit, but have editorial standards"
+S284,authoritystandards.com,https://authoritystandards.com/,OTH,Primary,0,Not sure what this is
+S285,ortegalawgroupllc.com,https://ortegalawgroupllc.com/what-are-your-options-if-your-asylum-is-denied-a-guide-to-appeals-and-relief-options/,CONS,Secondary,1,
+S286,sites.pitt.edu,https://sites.pitt.edu/~jdnorton/teaching/Phil_Sci_Core/Phil_Sci_Core_2022/docs/ML_revolution/Fazelpour_Danks_Algorithmic_Bias.pdf,ACA,Primary,1,
+S287,ace-usa.org,https://ace-usa.org/blog/research/research-foreignpolicy/primary-actors-in-the-ukrainian-conflict/,CIV,Secondary,Unsure,
+S288,imiscoe.org,https://www.imiscoe.org/news-and-blog/sc-blogs/reflex-studies/1532-twenty-years-of-reflexive-migration-studies-introduction-to-the-blog-series,ACA,Secondary,1,
+S289,codingscape.com,https://codingscape.com/blog/andrej-karpathys-deep-dive-into-llms-video,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S290,consilium.europa.eu,https://www.consilium.europa.eu/en/policies/benefits-and-risks-of-ai/,INS,Tertiary,1,
+S291,factually.co,https://factually.co/fact-checks/technology/dominion-voting-systems-2024-security-audits-findings-24fafc,CORP,Tertiary,0,AI
+S292,air.unimi.it,https://air.unimi.it/bitstream/2434/153786/4/phd_unimi_R07436.pdf,ACA,Primary,1,
+S293,san.com,https://san.com/cc/ice-coverage-exposes-partisan-medias-not-so-hidden-agendas-bias-breakdown/,NEW,Primary,1,News outlet announcing its discontinuation
+S294,paramountassure.com,https://paramountassure.com/glossary/what-is-encryption/,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S295,journals.4science.ge,https://journals.4science.ge/index.php/sociopolitologos/article/view/3984,ACA,Secondary,1,
+S296,copernicus.eu,https://www.copernicus.eu/en/news/news/observer-global-climate-highlights-2025-insights-copernicus-climate-change-service,INS,Secondary,1,
+S297,aclanthology.org,https://aclanthology.org/2025.findings-acl.45/,PREP,Primary,1,
+S298,koho.ca,https://www.koho.ca/learn/whats-the-safest-way-to-save-money-during-an-economic-downturn/,CORP,Secondary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S299,balto.ai,https://www.balto.ai/blog/how-ai-already-impacts-our-lives-in-unforeseen-ways/,CORP,Tertiary,Unsure,"Company promoting a product, but on a topic on which they have expertise"
+S300,tickeron.com,https://tickeron.com/trading-investing-101/what-is-income-inequality/,UGC,Tertiary,0,
