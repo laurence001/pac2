@@ -1,17 +1,8 @@
-# Source credibility: inter-coder sample
-
-This folder documents the inter-coder reliability check of the hand-coded sources cited by four AI search engines (Google AI Overview, Microsoft Copilot, Duck.ai, Perplexity) in 800 responses to 200 prompts.
+# Source credibility
 
 - **Data file:** `source_credibility_intercoder_sample.csv` (300 links coded by the second annotator)
 - **Full coded corpus:** `links_corpus_en.xlsx` (7,634 links coded by the first author)
 
-## Sample
-
-A random sample of 300 cited links (3.9% of the corpus) was coded independently by a second annotator who did not see the first author's codes. The links were presented in random order, with their URL and domain only (no information about the engine, the prompt or the prompt type).
-
-## Files and columns
-
-`source_credibility_intercoder_sample.csv` (UTF-8, comma-separated, 300 rows)
 
 | Column | Content |
 |---|---|
@@ -68,7 +59,7 @@ General rules:
 
 The annotator judged credibility from the page itself, without consulting rating lists such as Media Bias/Fact Check or OpenSources.
 
-## Annotator's account of her coding choices
+## Annotator's coding choices
 
 Criteria used to assess credibility:
 
@@ -109,15 +100,6 @@ The first author's coding of the full corpus follows the same codebook, with thr
 2. **Reference lists.** News outlets are coded credible unless they appear on Media Bias/Fact Check (Questionable, Conspiracy-Pseudoscience) or OpenSources.
 3. **Stricter credibility rules.** Preprints, consultancies, corporate pages and Wikipedia are coded not credible.
 
-## Agreement
 
-Agreement between the annotator's codes and the first author's independent codes (Cohen's kappa, 95% bootstrap confidence intervals, 2,000 resamples). Links coded Unsure by the annotator were counted as not credible.
-
-| Variable | n | Agreement | κ | 95% CI |
-|---|---|---|---|---|
-| Category | 300 | 73.3% | 0.70 | 0.64–0.75 |
-| Category (ACA and EDU merged) | 300 | 76.3% | 0.72 | 0.67–0.78 |
-| Credibility | 300 | 77.3% | 0.53 | 0.42–0.62 |
-| Type (proximity) | 286 | 54.9% | 0.30 | 0.22–0.39 |
 
 Most credibility disagreements concern preprints, consultancies and NGOs, which the annotator rated more leniently than the first author. Proximity remained the least reliable judgement, particularly the line between secondary and tertiary sources.
