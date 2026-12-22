@@ -1,7 +1,5 @@
 # Grounding validation: coding instructions
 
-**196 claim–citation items**
-
 ## Purpose
 
 These codes validate the automated grounding measure: does a cited source support the claim it accompanies? They are compared with the verdicts of the automated models after all items have been coded.
